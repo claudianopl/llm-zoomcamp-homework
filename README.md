@@ -72,7 +72,7 @@ Antes de executar os notebooks, preencha `module-01/.env` com seus valores para 
 
 ## 📝 Licença
 
-Este repositório ainda não possui uma licença definida.
+Distribuído sob a licença MIT. Consulte [LICENSE](./LICENSE) para ver os termos.
 
 ---
 
